@@ -78,7 +78,7 @@ window.resizable(False, False)     # lock the size
 label.config(fg="red")
  """
 
-""" import tkinter as tk
+import tkinter as tk
 
 window = tk.Tk()
 window.title("Sign Up")
@@ -113,4 +113,4 @@ submit = tk.Button(
 )
 submit.pack(pady=10)
 
-window.mainloop() """
+window.mainloop()
